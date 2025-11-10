@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <label for="in1">Enter your age:</label>
+        <input type="number" id="in1">
+        <button type="submit" onclick="getage()">Submit</button>
+    </form>
+   <script>
+function getage(){
+    var age= parseInt (document.getElementById("in1").value);
+     if (age >= 18) {
+        document.write("You are eligible to cast your vote.")
+    }
+
+    else {
+        document.write("You are not eligible to cast your vote.")
+    }
+}
+
+   </script> 
+</body>
+</html>
